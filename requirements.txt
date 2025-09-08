@@ -1,0 +1,6 @@
+
+tensorflow>=2.13
+tensorflow-text==2.13.*
+tensorflow_hub>=0.12
+tf-models-official==2.13.*
+matplotlib
